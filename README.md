@@ -1,4 +1,4 @@
-# Data-Analysis
+# Great Lakes Ice Concentration Data Analysis
 
 # Developed as a course project for CPS188 at Toronto Metropolitan University.
 
